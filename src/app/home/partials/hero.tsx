@@ -60,7 +60,8 @@ export function Hero() {
               {skillTech.map((tech) => (
                 <li
                   key={tech.id}
-                  className="border-2 border-primary-300 rounded-full"
+                  className="flex justify-center"
+                  
                 >
                   <Image
                     src={tech.icons}
